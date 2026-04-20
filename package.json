@@ -1,0 +1,12 @@
+{
+  "name": "ttm-tester",
+  "version": "1.0.0",
+  "description": "ttm_rules.md 对话测试与漏洞发现系统",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
